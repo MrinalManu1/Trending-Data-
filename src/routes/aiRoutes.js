@@ -9,4 +9,6 @@ router.post("/generate-content", authMiddleware, generateContent);
 
 router.post("/generate-thumbnail", authMiddleware, generateThumbnail);
 
+
+
 export default router;
